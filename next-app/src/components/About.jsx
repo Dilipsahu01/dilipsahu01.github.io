@@ -92,7 +92,7 @@ export default function About() {
           >
             <div className="flex flex-col gap-1 border-l border-sage/30 pl-4">
               <span className="text-xs font-mono text-sage uppercase">Current</span>
-              <span className="text-sm font-medium">SDE Intern @ Zetheta Algorithms</span>
+              <span className="text-sm font-medium">Research Intern @ IIT Madras</span>
             </div>
             <div className="flex flex-col gap-1 border-l border-sage/30 pl-4">
               <span className="text-xs font-mono text-sage uppercase">Education</span>

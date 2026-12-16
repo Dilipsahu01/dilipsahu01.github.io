@@ -32,6 +32,17 @@ const projects = [
     github: "https://github.com/Dilipsahu01/tourai_project"
   },
   {
+    title: "BTC Volatility & Microstructure",
+    summary: "Binance vs Hyperliquid Quant Engine",
+    bullets: [
+      "Built a walk-forward BTC volatility forecaster (896 out-of-sample days): Ridge on HAR + range/volume reached QLIKE 0.28 vs 0.41 for HAR-RV.",
+      "Engineered a dynamic jump-band engine on 385,192 5-minute bars, 20.9% narrower than GARCH(1,1)-t, with Mondrian conformal calibration across 12 session-regime cells.",
+      "Processed 104.9M Binance and Hyperliquid WebSocket messages; Hasbrouck and Gonzalo–Granger tests show lag-0 price discovery."
+    ],
+    tech: ["Python", "Quant", "Pandas", "SciPy", "WebSockets"],
+    github: "https://github.com/Dilipsahu01"
+  },
+  {
     title: "NIT Mizoram Bus Tracker",
     summary: "Live Campus Transit & Telemetry Platform",
     bullets: [

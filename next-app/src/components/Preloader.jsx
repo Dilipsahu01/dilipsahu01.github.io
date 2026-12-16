@@ -2,11 +2,19 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { usePathname } from "next/navigation";
 
 export default function Preloader() {
-  const [isLoading, setIsLoading] = useState(true);
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const [isLoading, setIsLoading] = useState(isHome);
 
   useEffect(() => {
+    if (!isHome) {
+      setIsLoading(false);
+      return;
+    }
+
     // Lock scrolling while preloader is active
     document.body.style.overflow = "hidden";
     
@@ -19,7 +27,9 @@ export default function Preloader() {
       clearTimeout(timer);
       document.body.style.overflow = "";
     };
-  }, []);
+  }, [isHome]);
+
+  if (!isHome) return null;
 
   return (
     <AnimatePresence>

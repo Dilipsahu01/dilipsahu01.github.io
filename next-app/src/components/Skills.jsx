@@ -12,7 +12,7 @@ const skillCategories = [
   },
   {
     title: "Backend & Systems",
-    skills: ["FastAPI", "Flask", "Django", "REST APIs", "SQLAlchemy", "JWT", "Apache Kafka", "Event-Driven Systems"]
+    skills: ["FastAPI", "Next.js", "React.js", "Node.js", "Express.js", "Pydantic", "Flask", "Django", "REST APIs", "SQLAlchemy", "JWT", "Apache Kafka", "Event-Driven Systems"]
   },
   {
     title: "Databases",
@@ -20,7 +20,7 @@ const skillCategories = [
   },
   {
     title: "AI & ML",
-    skills: ["ONNX Runtime", "Prophet", "Whisper", "Sentence Transformers", "BM25", "Anthropic SDK", "Pandas", "Scikit-learn", "RAG"]
+    skills: ["PyTorch", "ONNX Runtime", "Hugging Face", "LangChain", "Gaussian Processes", "VMD", "Prophet", "Whisper", "Sentence Transformers", "BM25", "Anthropic SDK", "Pandas", "Scikit-learn", "RAG"]
   },
   {
     title: "Edge AI & Hardware",

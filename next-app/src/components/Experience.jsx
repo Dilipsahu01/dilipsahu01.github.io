@@ -7,9 +7,27 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const experienceData = [
   {
-    title: "Software Engineer Intern",
+    title: "Research Intern (Prof. S. Sundar)",
+    company: "Indian Institute of Technology (IIT) Madras",
+    date: "Dec 2026 - Jan 2027",
+    bullets: [
+      "Built UQ-Trade, a probabilistic forecasting pipeline for NIFTY 50 (2010–2026) and Bitcoin (2015–2026), decomposing aleatoric and epistemic uncertainty via Law of Total Variance across MC-Dropout (T=100), Deep Ensembles (M=5), and Causal Rolling VMD + Heteroscedastic GPR.",
+      "Applied post-hoc scalar recalibration on held-out validation splits, achieving 92.6–95.7% empirical coverage on 95% predictive intervals under regime shifts.",
+      "Implemented expanding walk-forward validation (19 NIFTY folds, 9 BTC folds) with horizon purging and evaluated risk-adjusted performance via Diebold–Mariano (Newey–West HAC) and paired circular block bootstrap tests."
+    ]
+  },
+  {
+    title: "Undergraduate Fellow",
+    company: "TEXMIN Foundation, IIT (ISM) Dhanbad & NIT Mizoram",
+    date: "2026 - 2027",
+    bullets: [
+      "Selected for the TEXMIN Undergraduate Fellowship in collaboration with IIT (ISM) Dhanbad and NIT Mizoram."
+    ]
+  },
+  {
+    title: "Software Engineer Intern (Project-Based)",
     company: "Zetheta Algorithms Private Limited",
-    date: "Jul 2026 - Present",
+    date: "Jul 2026 - Aug 2026",
     bullets: [
       "Architecting a production-grade financial reconciliation engine processing 100,000+ multi-bank transactions.",
       "Designed canonical ingestion pipelines supporting MT940 SWIFT, ISO 20022 XML, and CSV using FastAPI.",
